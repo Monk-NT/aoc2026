@@ -11,3 +11,6 @@ zig-out/
 # Haskell
 *.yaml.lock
 *.stack-work
+
+#Oding
+*.bin
