@@ -6,10 +6,10 @@ randomize: randomize-build
         ./randomizer/randomizer >> README.md
 
 randomize-clean:
-        rm randomizer/randomizer
+        rm -f randomizer/randomizer
 
 day01-clean:
-        rm day01.bin
+        rm -f day01.bin
 
 day01-build:
         odin build day01
