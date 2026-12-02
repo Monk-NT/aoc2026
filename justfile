@@ -26,7 +26,7 @@ day02-clean:
         (cd day02 && cabal clean)
 
 day02-run:
-        (cd day02 && cabal run day02)
+        (cd day02 && cabal run day02 -- input)
 
 day02: day02-run
 
