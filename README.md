@@ -18,3 +18,7 @@ This was my first time using Odin. It was a realatively easy task so I couldn't 
 construct.
 
 
+## Day 02
+
+This Advent Of Code should be done using: Haskell
+
