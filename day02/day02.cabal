@@ -23,7 +23,7 @@ name:               day02
 version:            0.1.0.0
 
 -- A short (one-line) description of the package.
-synopsis:           Day02 solution for AoC2026
+-- synopsis:
 
 -- A longer description of the package.
 -- description:
@@ -45,31 +45,17 @@ maintainer:         monk.nt@gmail.com
 build-type:         Simple
 
 -- Extra doc files to be distributed with the package, such as a CHANGELOG or a README.
-extra-doc-files:
-    CHANGELOG.md
-    README.md
+extra-doc-files:    CHANGELOG.md
 
 -- Extra source files to be distributed with the package, such as examples, or a tutorial module.
 -- extra-source-files:
 
-common extensions
-    default-language: GHC2021
-
-common ghc-options
-    ghc-options: -Wall -Widentities
-
-common rts-options
-    ghc-options: -rtsopts -threaded "-with-rtsopts=-N"
+common warnings
+    ghc-options: -Wall
 
 executable day02
-    -- Common language extensions
-    import:           extensions
-
-    -- Common compiler warnings and optimisations
-    import:           ghc-options
-
-    -- Common RTS options
-    import:           rts-options
+    -- Import common warning flags.
+    import:           warnings
 
     -- .hs or .lhs file containing the Main module.
     main-is:          Main.hs
@@ -81,7 +67,7 @@ executable day02
     -- other-extensions:
 
     -- Other library packages from which modules are imported.
-    build-depends:    base ^>=4.22.0.0
+    build-depends:    base ^>=4.20.2.0
 
     -- Directories containing source files.
     hs-source-dirs:   app
